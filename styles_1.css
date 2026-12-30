@@ -1,0 +1,44 @@
+#header {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  display: block;
+  background-color: rgb(175, 166, 166);
+}
+
+#container {
+  border: 1px solid #333;
+  height: 20%;
+  padding: 10px;
+}
+
+#nav {
+  display: inline-block;
+  color: black;
+  padding: 10px;
+  text-decoration: none;
+}
+
+#nav a {
+  display: inline-block;
+  background-color: lightblue;
+  color: black;
+  text-decoration: none;
+  padding: 8px 12px;
+  margin-right: 8px;
+}
+
+#nav2 {
+  text-decoration: none;
+  color: black;
+  margin-right: 10px;
+  text-decoration: none;
+}
+
+#nav2 a {
+  display: inline-block;
+  background-color: lightgreen;
+  color: black;
+  text-decoration: none;
+  padding: 8px 12px;
+  margin-right: 8px;
+}
